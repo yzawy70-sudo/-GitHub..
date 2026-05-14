@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صارة التعليمية | الباكالوريا</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<header>
+    <div class="logo">
+        <i class="fas fa-crown"></i>
+        <h1>صارة <span>التعليمية</span></h1>
+    </div>
+    <p class="tagline">منصة الباكالوريا الشاملة</p>
+</header>
+
+<!-- شريط المواد الرئيسي -->
+<nav>
+    <button class="nav-btn active" data-page="home">🏠 الرئيسية</button>
+    <button class="nav-btn" data-page="math">📐 رياضيات</button>
+    <button class="nav-btn" data-page="physics">⚡ فيزياء</button>
+    <button class="nav-btn" data-page="science">🧬 علوم</button>
+    <button class="nav-btn" data-page="arabic">📖 عربية</button>
+    <button class="nav-btn" data-page="english">🇬🇧 انجليزية</button>
+    <button class="nav-btn" data-page="french">🇫🇷 فرنسية</button>
+    <button class="nav-btn" data-page="quran">🕌 قرآن</button>
+    <button class="nav-btn" data-page="tools">🛠️ أدوات</button>
+</nav>
+
+<main>
+    <!-- الصفحة الرئيسية -->
+    <div id="home" class="page active">
+        <div class="hero">
+            <i class="fas fa-star-of-life"></i>
+            <h2>مرحباً بكِ يا <span>صارة</span></h2>
+            <p>منصتك لتحضير الباكالوريا بثقة</p>
+            <div class="stats">
+                <div>📚 6 مواد</div>
+                <div>🎥 40+ درس</div>
+                <div>🛠️ أدوات ذكية</div>
+            </div>
+        </div>
+        <div class="subjects-grid">
+            <div class="subject-card" data-page="math"><i class="fas fa-square-root-alt"></i><h3>الرياضيات</h3><p>الأستاذ عبدالباسط</p></div>
+            <div class="subject-card" data-page="physics"><i class="fas fa-atom"></i><h3>الفيزياء</h3><p>الأستاذة زدون</p></div>
+            <div class="subject-card" data-page="science"><i class="fas fa-dna"></i><h3>العلوم</h3><p>الأستاذ أيوب</p></div>
+            <div class="subject-card" data-page="arabic"><i class="fas fa-language"></i><h3>اللغة العربية</h3><p>الأستاذ حيقون</p></div>
+            <div class="subject-card" data-page="english"><i class="fas fa-globe"></i><h3>اللغة الإنجليزية</h3><p>الأستاذ أمين</p></div>
+            <div class="subject-card" data-page="french"><i class="fas fa-flag"></i><h3>اللغة الفرنسية</h3><p>الأستاذة سالي</p></div>
+        </div>
+    </div>
+
+    <!-- الرياضيات -->
+    <div id="math" class="page">
+        <h2 class="section-title">📐 الرياضيات - الأستاذ عبدالباسط</h2>
+        <div class="lessons-grid">
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/r5AsdnMzQMs"><i class="fas fa-chart-line"></i><h3>الدوال</h3><button>▶️ مشاهدة</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/t6iFguGuTgA"><i class="fas fa-chart-line"></i><h3>المتتاليات</h3><button>▶️ مشاهدة</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/ng2FVIXongg"><i class="fas fa-dice"></i><h3>الاحتمالات</h3><button>▶️ مشاهدة</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/jw5DRiOTwtw"><i class="fas fa-square-root-alt"></i><h3>الأعداد المركبة</h3><button>▶️ مشاهدة</button></div>
+        </div>
+    </div>
+
+    <!-- الفيزياء -->
+    <div id="physics" class="page">
+        <h2 class="section-title">⚡ الفيزياء - الأستاذة زدون</h2>
+        <div class="lessons-grid">
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/F-hskvylIS8"><i class="fas fa-car"></i><h3>المكتسبات القبلية + متابعة زمنية</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/bD7iqM3XD2Q"><i class="fas fa-globe"></i><h3>حركة الأقمار والكواكب</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/cnr151Wd_KE"><i class="fas fa-arrow-down"></i><h3>سقوط جسم شاقولي (حر)</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/8FU97geZzko"><i class="fas fa-arrows-alt"></i><h3>الحركة في مستوى</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/fpa2HV8qvM0"><i class="fas fa-projectile"></i><h3>حركة قذيفة</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/AqRvgAd-bvQ"><i class="fas fa-bolt"></i><h3>المكثفة</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/mzzFUj6l6JQ"><i class="fas fa-waveform"></i><h3>الوشيعة</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/PAg6aczI_F8"><i class="fas fa-flask"></i><h3>الأحماض والأسس</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/VTympAd3SBQ"><i class="fas fa-radiation"></i><h3>الفيزياء النووية</h3><button>▶️</button></div>
+        </div>
+    </div>
+
+    <!-- العلوم -->
+    <div id="science" class="page">
+        <h2 class="section-title">🧬 العلوم - الأستاذ أيوب</h2>
+        <div class="lessons-grid">
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/QM92NXQBncg"><i class="fas fa-dna"></i><h3>تركيب البروتين</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/1tFiEnhSvpc"><i class="fas fa-shapes"></i><h3>علاقة البنية والوظيفة</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/3KjRoZxTk9w"><i class="fas fa-cogs"></i><h3>الإنزيمات</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/KCR5icYu49Q"><i class="fas fa-shield-alt"></i><h3>المناعة الذاتية</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/vdkwxOfS_-s"><i class="fas fa-shield-virus"></i><h3>المناعة الخلطية والخلوية</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/JsxGpuwWGHc"><i class="fas fa-brain"></i><h3>الاتصال العصبي</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/Gaqcfqg0hvo"><i class="fas fa-lungs"></i><h3>التنفس والتخمر</h3><button>▶️</button></div>
+        </div>
+    </div>
+
+    <!-- اللغة العربية -->
+    <div id="arabic" class="page">
+        <h2 class="section-title">📖 اللغة العربية - الأستاذ حيقون</h2>
+        <div class="lessons-grid">
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/ehvkRib6vBg"><i class="fas fa-pen-fancy"></i><h3>البناء اللغوي</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/iXeSJjW8MOM"><i class="fas fa-book"></i><h3>البناء الفكري - شعر المهجر</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/7a0TmUw6b5U"><i class="fas fa-landmark"></i><h3>الشعر السياسي - الجزء الأول</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/BCaMcoSkZKs"><i class="fas fa-landmark"></i><h3>الشعر السياسي - الجزء الثاني</h3><button>▶️</button></div>
+        </div>
+    </div>
+
+    <!-- الإنجليزية -->
+    <div id="english" class="page">
+        <h2 class="section-title">🇬🇧 اللغة الإنجليزية - الأستاذ أمين</h2>
+        <div class="lessons-grid">
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/PH3dyDCPVKU"><i class="fas fa-book"></i><h3>Grammar - قواعد</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/zJK6PQoOZVE"><i class="fas fa-font"></i><h3>Vocabulary - مصطلحات</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/9yZvvlByB2E"><i class="fas fa-shield-alt"></i><h3>السلامة أولاً</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/PR4C0Abp9Lc"><i class="fas fa-moon"></i><h3>علم الفلك</h3><button>▶️</button></div>
+        </div>
+    </div>
+
+    <!-- الفرنسية -->
+    <div id="french" class="page">
+        <h2 class="section-title">🇫🇷 اللغة الفرنسية - الأستاذة سالي</h2>
+        <div class="lessons-grid">
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/pJHmk2AJWak"><i class="fas fa-history"></i><h3>Texte historique</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/skr6-UvdMGI"><i class="fas fa-comments"></i><h3>Débat d'idées</h3><button>▶️</button></div>
+            <div class="lesson-card" data-url="https://www.youtube.com/embed/DoH8VfCyuG0"><i class="fas fa-microphone-alt"></i><h3>Le discours</h3><button>▶️</button></div>
+        </div>
+    </div>
+
+    <!-- القرآن -->
+    <div id="quran" class="page">
+        <div class="quran-card">
+            <i class="fas fa-quran"></i>
+            <h2>القرآن الكريم</h2>
+            <p>الشيخ مشاري العفاسي | سورة مريم</p>
+            <audio controls src="https://server8.mp3quran.net/afs/019.mp3"></audio>
+        </div>
+    </div>
+
+    <!-- الأدوات -->
+    <div id="tools" class="page">
+        <h2 class="section-title">🛠️ أدوات الدراسة</h2>
+        <div class="tools-tabs">
+            <button class="tool-tab active" data-tool="calc">🧮 حاسبة</button>
+            <button class="tool-tab" data-tool="timer">⏱️ مؤقت</button>
+            <button class="tool-tab" data-tool="tasks">✓ مهام</button>
+        </div>
+        
+        <!-- آلة حاسبة متطورة -->
+        <div id="calcPanel" class="tool-panel active">
+            <div class="calc-screen" id="calcScreen">0</div>
+            <div class="calc-buttons">
+                <button class="c-btn" data-val="(">(</button><button class="c-btn" data-val=")">)</button><button class="c-btn" data-val="%">%</button><button class="c-btn op" data-val="C">C</button>
+                <button class="c-btn" data-val="7">7</button><button class="c-btn" data-val="8">8</button><button class="c-btn" data-val="9">9</button><button class="c-btn op" data-val="/">÷</button>
+                <button class="c-btn" data-val="4">4</button><button class="c-btn" data-val="5">5</button><button class="c-btn" data-val="6">6</button><button class="c-btn op" data-val="*">×</button>
+                <button class="c-btn" data-val="1">1</button><button class="c-btn" data-val="2">2</button><button class="c-btn" data-val="3">3</button><button class="c-btn op" data-val="-">-</button>
+                <button class="c-btn" data-val="0">0</button><button class="c-btn" data-val=".">.</button><button class="c-btn" data-val="√">√</button><button class="c-btn op" data-val="+">+</button>
+                <button class="c-btn" data-val="^">xʸ</button><button class="c-btn" data-val="π">π</button><button class="c-btn" data-val="e">e</button><button class="c-btn equal" data-val="=">=</button>
+            </div>
+        </div>
+
+        <!-- مؤقت -->
+        <div id="timerPanel" class="tool-panel">
+            <div class="timer-display" id="timerDisplay">25:00</div>
+            <div><button id="startTimer" class="tool-btn">▶️ بدء</button><button id="pauseTimer" class="tool-btn">⏸️ إيقاف</button><button id="resetTimer" class="tool-btn">🔄 إعادة</button></div>
+            <div class="presets"><button class="preset" data-m="25">25 د</button><button class="preset" data-m="5">5 د</button><button class="preset" data-m="45">45 د</button></div>
+        </div>
+
+        <!-- المهام -->
+        <div id="tasksPanel" class="tool-panel">
+            <div class="task-input"><input type="text" id="taskInput" placeholder="مهمة جديدة..."><button id="addTaskBtn">+</button></div>
+            <div id="tasksList" class="tasks-list"></div>
+        </div>
+    </div>
+</main>
+
+<!-- نافذة الفيديو -->
+<div id="videoModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header"><h3 id="modalTitle">▶️ تشغيل الدرس</h3><span class="close-modal">✖</span></div>
+        <div class="modal-body"><div class="video-wrapper"><iframe id="videoFrame" frameborder="0" allowfullscreen></iframe></div></div>
+    </div>
+</div>
+
+<footer>⭐ إعداد: <span>صارة</span> ⭐</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
